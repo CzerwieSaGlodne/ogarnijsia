@@ -1,0 +1,12 @@
+node_modules/
+release/
+dist/
+data/
+data.json
+window.json
+sync-settings.json
+kopia-przed-*.json
+build/ico/
+*.log
+.DS_Store
+Thumbs.db
