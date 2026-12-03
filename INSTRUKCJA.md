@@ -66,20 +66,22 @@ Tablic nie wysyłamy do żadnej chmury.
 
 ### B2. Wypchnij folder
 
-W PowerShell:
+Folder ma już lokalne repozytorium i pierwszy commit. W PowerShell:
 
 ```powershell
 cd "C:\Users\Natalia\Documents\TO DO LIST DLA JULKI"
-git add .
-git commit -m "OGARNIJSIE 1.0.0"
 git remote add origin https://github.com/CzerwieSaGlodne/ogarnijsia.git
 git push -u origin main
 ```
 
-Jeśli `git init` nie został jeszcze wykonany:
+Jeśli folder nie ma jeszcze repozytorium (np. po skopiowaniu bez `.git`):
 
 ```powershell
 git init -b main
+git add .
+git commit -m "OGARNIJSIE 1.0.0"
+git remote add origin https://github.com/CzerwieSaGlodne/ogarnijsia.git
+git push -u origin main
 ```
 
 ### B3. Włącz GitHub Pages

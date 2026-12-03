@@ -178,7 +178,8 @@ i ustaw dla niego `--snow-color`.
    nagłówka oraz `--ok-*` i `--danger-*`.
 3. Dodaj podgląd kolorów do `THEME_PREVIEW` w `src/js/board.js`.
 4. Dopisz kolor paska stanu do `STATUS_COLOR` w `src/js/app.js`.
-5. Jeśli motyw jest ciemny, dodaj go do `DARK_THEMES` w `src/js/app.js`.
+5. Jeśli motyw jest ciemny, ustaw `dark: true` we wpisie `THEMES`
+   w `src/js/store.js` — `app.js` ustawi wtedy `color-scheme: dark`.
 6. Dopisz kolory paska tytułu Windows do `TITLE_BAR_BY_THEME`
    w `electron/main.js`.
 7. Jeśli motyw jest świąteczny, dodaj go do `CHRISTMAS_THEMES` w `snow.js`
